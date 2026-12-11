@@ -4,6 +4,12 @@ Experimental talking transceiver controller by Jean Weber, LX1WJ, for a Raspberr
 
 This repository preserves the supplied PiHAMTRC **0.7.0** source snapshot. HamPiTRC is the publication name; existing Python filenames and spoken startup name remain PiHAMTRC. It is a separate experiment related to [Talking Remote Controller LX1WJ](https://github.com/jewelux/Talking-Remote-Controller-LX1WJ).
 
+## About this project
+
+A hobby project by a radio amateur, for radio amateurs – open source and non-commercial. There is no support, no warranty and no after-sales service.
+
+If you have a question, you are welcome to write to me. I answer as a fellow ham, when I can – not as a service.
+
 ## Status
 
 The source implements nine banks covering frequency/mode, filters, VFO, monitor, RIT, repeater, memory/scan/D-Star/GPS, CI-V setup, and system functions. See [KEYPAD.md](KEYPAD.md) for the complete English key reference. Implementation does not establish that every function has been verified on a radio.
